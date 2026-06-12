@@ -1,0 +1,42 @@
+=== Message 1 ===
+Message ID: 2533781683
+Message Hash: 25:1:INYIKO
+Recipient: 0761113078
+Message: 	I love Nyiko
+Timestamp: 2026-05-23T21:02:35.487189600
+------------------------
+=== Message 1 ===
+Message ID: 2543389581
+Message Hash: 25:1:HELLOTOMMOROW
+Recipient: 0761113078
+Message: Hello what time is the programming class tommorow
+Timestamp: 2026-05-25T20:17:27.725625200
+------------------------
+=== Message 1 ===
+Message ID: 5027370972
+Message Hash: 50:1:UWAUFSCVOYTPUWAUFSCVOYTP
+Recipient: 0820621694
+Message: uwaufscvoytp
+Timestamp: 2026-05-25T22:54:51.153039
+------------------------
+=== Message 1 ===
+Message ID: 7508139015
+Message Hash: 75:1:LXJFJOIISFOWGYFLXJFJOIISFOWGYF
+Recipient: 0820621694
+Message: LXJFJOIISFOWGYF
+Timestamp: 2026-06-11T15:40:58.950479800
+------------------------
+=== Message 1 ===
+Message ID: 5237398458
+Message Hash: 52:1:SDFJJDTKSDFJJDTK
+Recipient: 0761113078
+Message: sdfjjdtk
+Timestamp: 2026-06-12T11:12:07.142450200
+------------------------
+=== Message 1 ===
+Message ID: 6750812109
+Message Hash: 67:1:HOWSIDE?
+Recipient: 0761113078
+Message: How is the exam preparations that side?
+Timestamp: 2026-06-12T20:16:05.218048900
+------------------------
